@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="whiteapex.png" 
+                 alt="APEX Logo" 
+                 class="logo-img light-logo">
+            <img src="blackapex.png" 
+                 alt="APEX Logo Dark" 
+                 class="logo-img dark-logo">
+        </a>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="toggle-btn" onclick="toggleTheme()">🌙</button>
+      </nav>
+        <!-- Chat Messages Floating Container -->
+    <div class="chat-messages" id="chatMessages">
+        <!-- Messages will appear here -->
+              
+    </div>
+    
+    <div class="chat-container">
+        
+        <div class="chat-input">
+          <input type="text" id="msgInput" placeholder="Type a message...">
+          <button onclick="sendMsg()">Send</button>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
